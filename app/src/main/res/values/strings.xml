@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motion Planner</string>
+    <string name="sign_in_with_google">Zaloguj sie przez Google</string>
+    <string name="dashboard">Dzis</string>
+    <string name="tasks">Zadania</string>
+    <string name="calendar">Kalendarz</string>
+    <string name="add_task">Dodaj zadanie</string>
+    <string name="auto_schedule">Automatyczne planowanie</string>
+    <string name="no_events_today">Brak wydarzen na dzis</string>
+    <string name="no_tasks">Brak zadan</string>
+    <string name="priority_high">Wysoki</string>
+    <string name="priority_medium">Sredni</string>
+    <string name="priority_low">Niski</string>
+</resources>
